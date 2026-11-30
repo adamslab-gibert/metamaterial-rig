@@ -1,9 +1,9 @@
 {
  "accepting": true,
  "note": "",
- "updated": "2026-11-30T17:03:28.620Z",
+ "updated": "2026-11-30T17:26:03.512Z",
  "home": false,
- "auto_fill": false,
+ "auto_fill": true,
  "command": {
   "id": "halt-1795575182832",
   "action": "halt",
