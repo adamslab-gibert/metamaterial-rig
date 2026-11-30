@@ -1328,5 +1328,21 @@
   "method": "A DNN trained on benchmark 20k which uses a forward CNN to rank predictions / calculate loss",
   "pattern": "111101101110011010010001000010000011101101111101111001010100001001011110111100111010000110000111100111111",
   "curve": "results/44/6/curve.json"
+ },
+ {
+  "issue": 44,
+  "batch_index": 7,
+  "user": "ewill1904",
+  "name": "Eric Williamson",
+  "target": "T7",
+  "score_N": 1.0724,
+  "stroke_error_mm": 1.375,
+  "max_displacement_mm": 28.375,
+  "reached_20N": true,
+  "max_force_N": 20.0,
+  "tested_at": "2026-11-30T21:28:45Z",
+  "method": "A DNN trained on benchmark 20k which uses a forward CNN to rank predictions / calculate loss",
+  "pattern": "111111011011111010000111001110011101110110000100000100010000000100110110011000000010000100010011100001101",
+  "curve": "results/44/7/curve.json"
  }
 ]
