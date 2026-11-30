@@ -1,7 +1,7 @@
 {
- "accepting": false,
- "note": "Testing will be paused at 2:00pm today. It will resume again at 12pm tomorrow.",
- "updated": "2026-11-30T18:23:52.501Z",
+ "accepting": true,
+ "note": "",
+ "updated": "2026-11-30T20:49:50.983Z",
  "home": false,
  "auto_fill": false,
  "command": {
