@@ -1,8 +1,8 @@
 {
- "accepting": false,
- "note": "Stopped by the lab.",
- "updated": "2026-12-01T20:14:36.829Z",
- "home": true,
+ "accepting": true,
+ "note": "",
+ "updated": "2026-12-01T20:17:43.128Z",
+ "home": false,
  "auto_fill": false,
  "command": {
   "id": "connect-1796155970654",
