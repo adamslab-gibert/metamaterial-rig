@@ -1,7 +1,7 @@
 {
- "accepting": true,
- "note": "",
- "updated": "2026-12-01T20:22:19.363Z",
+ "accepting": false,
+ "note": "The rig is in maintenance mode. Your submissions will be tested once it it fixed.",
+ "updated": "2026-12-01T20:25:25.659Z",
  "home": false,
  "auto_fill": false,
  "command": {
