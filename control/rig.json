@@ -1,25 +1,18 @@
 {
  "accepting": false,
  "note": "The rig is in maintenance mode. Your submissions will be tested once it it fixed.",
- "updated": "2026-12-01T20:25:25.659Z",
+ "updated": "2026-12-01T20:26:39.287Z",
  "home": false,
  "auto_fill": false,
  "command": {
-  "id": "homeaxis-1796156539139",
+  "id": "homeaxis-1796156798739",
   "action": "home_axis",
-  "at": "2026-12-01T20:22:19.139Z",
+  "at": "2026-12-01T20:26:38.739Z",
   "ender": 0,
-  "axis": "X"
+  "axis": "Y"
  },
  "maintenance": true,
  "commands": [
-  {
-   "id": "connect-1793637052154",
-   "action": "connect",
-   "at": "2026-11-02T16:30:52.154Z",
-   "ender0": "COM4",
-   "home": false
-  },
   {
    "id": "connect-1793637089816",
    "action": "connect",
@@ -136,6 +129,13 @@
    "at": "2026-12-01T20:22:19.139Z",
    "ender": 0,
    "axis": "X"
+  },
+  {
+   "id": "homeaxis-1796156798739",
+   "action": "home_axis",
+   "at": "2026-12-01T20:26:38.739Z",
+   "ender": 0,
+   "axis": "Y"
   }
  ],
  "auto_resume": true,
