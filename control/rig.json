@@ -1,7 +1,7 @@
 {
  "accepting": true,
  "note": "",
- "updated": "2026-12-01T00:17:25.408Z",
+ "updated": "2026-12-01T03:04:27.375Z",
  "home": false,
  "auto_fill": false,
  "command": {
@@ -135,6 +135,6 @@
   }
  ],
  "auto_resume": true,
- "rest_every": 100,
+ "rest_every": 200,
  "rest_minutes": 30
 }
