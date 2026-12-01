@@ -1,23 +1,18 @@
 {
  "accepting": true,
  "note": "",
- "updated": "2026-12-01T20:17:43.128Z",
+ "updated": "2026-12-01T20:19:24.012Z",
  "home": false,
  "auto_fill": false,
  "command": {
-  "id": "connect-1796155970654",
+  "id": "connect-1796156363801",
   "action": "connect",
-  "at": "2026-12-01T20:12:50.654Z",
-  "mark10": "COM6",
+  "at": "2026-12-01T20:19:23.801Z",
+  "ender1": "COM5",
   "home": false
  },
  "maintenance": true,
  "commands": [
-  {
-   "id": "restart_program-1793488076419",
-   "action": "restart_program",
-   "at": "2026-10-31T23:07:56.418Z"
-  },
   {
    "id": "connect-1793591899219",
    "action": "connect",
@@ -133,6 +128,13 @@
    "action": "connect",
    "at": "2026-12-01T20:12:50.654Z",
    "mark10": "COM6",
+   "home": false
+  },
+  {
+   "id": "connect-1796156363801",
+   "action": "connect",
+   "at": "2026-12-01T20:19:23.801Z",
+   "ender1": "COM5",
    "home": false
   }
  ],
