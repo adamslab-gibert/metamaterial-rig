@@ -1,25 +1,16 @@
 {
  "accepting": true,
  "note": "",
- "updated": "2026-12-01T20:19:50.313Z",
+ "updated": "2026-12-01T20:21:08.679Z",
  "home": false,
  "auto_fill": false,
  "command": {
-  "id": "connect-1796156390101",
-  "action": "connect",
-  "at": "2026-12-01T20:19:50.101Z",
-  "ender0": "COM4",
-  "home": false
+  "id": "halt-1796156468679",
+  "action": "halt",
+  "at": "2026-12-01T20:21:08.679Z"
  },
  "maintenance": true,
  "commands": [
-  {
-   "id": "homeaxis-1793591958623",
-   "action": "home_axis",
-   "at": "2026-11-02T03:59:18.623Z",
-   "ender": 0,
-   "axis": "X"
-  },
   {
    "id": "stop_program-1793607008421",
    "action": "stop_program",
@@ -136,6 +127,11 @@
    "at": "2026-12-01T20:19:50.101Z",
    "ender0": "COM4",
    "home": false
+  },
+  {
+   "id": "halt-1796156468679",
+   "action": "halt",
+   "at": "2026-12-01T20:21:08.679Z"
   }
  ],
  "auto_resume": true,
