@@ -109,6 +109,8 @@
     if (has(i, "invalid")) return ["Needs fixing", "bad"];
     if (has(i, "awaiting-approval")) return ["Waiting for approval", "wait"];
     if (has(i, "queued")) return [has(i, "priority") ? "Waiting · front" : "Waiting", has(i, "priority") ? "front" : ""];
+    if (has(i, "done")) return ["Tested", ""];
+    if (has(i, "cancelled")) return ["Removed", ""];
     return ["Being checked", ""];
   }
   const order = i => has(i, "running") ? 0 : has(i, "queued") && has(i, "priority") ? 1 : has(i, "queued") ? 2 : has(i, "awaiting-approval") ? 3 : 4;
@@ -128,7 +130,10 @@
   // ---------------------------------------------------------------- sections
   function showRequests(issues) {
     const body = $("a-queue-body");
-    const rows = issues.filter(i => has(i, "pattern-request")).sort((a, b) => order(a) - order(b) || new Date(a.created_at) - new Date(b.created_at));
+    // GitHub's issue list sometimes still reports a finished request as open: drop anything already
+    // tested or removed, so a stale read cannot show it as waiting or "Being checked".
+    const rows = issues.filter(i => has(i, "pattern-request") && !has(i, "done") && !has(i, "cancelled"))
+      .sort((a, b) => order(a) - order(b) || new Date(a.created_at) - new Date(b.created_at));
     $("a-queue-sum").textContent = rows.length ? `${rows.length} open request${rows.length === 1 ? "" : "s"}` : "None open";
     body.innerHTML = "";
     if (!rows.length) { body.innerHTML = '<tr><td colspan="5" class="empty-note">No open requests.</td></tr>'; return; }
@@ -522,7 +527,8 @@
         }, `Admin: block ${user}`);
         let closed = 0;
         if (closeToo) {
-          const theirs = (await listOpen(`&creator=${encodeURIComponent(user)}`)).filter(i => has(i, "pattern-request") && !has(i, "running"));
+          const theirs = (await listOpen(`&creator=${encodeURIComponent(user)}`))
+            .filter(i => has(i, "pattern-request") && !has(i, "running") && !has(i, "done") && !has(i, "cancelled"));
           for (const i of theirs) {
             await removeRequest(i, "**Removed by the lab.** This account can no longer submit requests to the rig.");
             closed++;
