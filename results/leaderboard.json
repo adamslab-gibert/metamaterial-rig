@@ -1376,5 +1376,21 @@
   "method": "A DNN trained on benchmark 20k which uses a forward CNN to rank predictions / calculate loss",
   "pattern": "110111101001001010001100001010000100001111010101010000010001001111011101001000010101001111001010000110101",
   "curve": "results/44/9/curve.json"
+ },
+ {
+  "issue": 53,
+  "batch_index": 0,
+  "user": "skrocket",
+  "name": "ME274: Siddarth-Kumar",
+  "target": "T1",
+  "score_N": 3.6738,
+  "stroke_error_mm": -7.558,
+  "max_displacement_mm": 10.242,
+  "reached_20N": true,
+  "max_force_N": 20.0,
+  "tested_at": "2026-12-02T17:34:14Z",
+  "method": "Some were randomly typed, most were created with some form of symmetry.",
+  "pattern": "101010110110101011101110101011011010101110111010101101101010111011101010110110101011101110101011011010101",
+  "curve": "results/53/0/curve.json"
  }
 ]
