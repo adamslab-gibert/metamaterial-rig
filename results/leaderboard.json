@@ -1520,5 +1520,21 @@
   "method": "Some were randomly typed, most were created with some form of symmetry.",
   "pattern": "111010010010001010001011101001010001001010101001001110101111011101011110001110001110001100101001011000010",
   "curve": "results/53/8/curve.json"
+ },
+ {
+  "issue": 53,
+  "batch_index": 9,
+  "user": "skrocket",
+  "name": "ME274: Siddarth-Kumar",
+  "target": "T10",
+  "score_N": 3.1837,
+  "stroke_error_mm": -24.887,
+  "max_displacement_mm": 12.713,
+  "reached_20N": true,
+  "max_force_N": 20.0,
+  "tested_at": "2026-12-02T18:11:14Z",
+  "method": "Some were randomly typed, most were created with some form of symmetry.",
+  "pattern": "001100010100011000101000110001010001100010101100111010111001110101110011101011100111010111001110101110011",
+  "curve": "results/53/9/curve.json"
  }
 ]
