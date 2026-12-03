@@ -1,7 +1,7 @@
 {
- "accepting": false,
- "note": "Rig is no longer accepting patterns.",
- "updated": "2026-12-03T03:42:31.708Z",
+ "accepting": true,
+ "note": "",
+ "updated": "2026-12-03T17:31:54.049Z",
  "home": false,
  "auto_fill": false,
  "command": {
