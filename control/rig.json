@@ -1,7 +1,7 @@
 {
- "accepting": false,
- "note": "The rig will be available at 12pm tomorrow. You can download your results then",
- "updated": "2026-12-03T20:40:59.047Z",
+ "accepting": true,
+ "note": "",
+ "updated": "2026-12-04T17:23:42.647Z",
  "home": false,
  "auto_fill": false,
  "command": {
