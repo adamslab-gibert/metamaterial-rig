@@ -534,7 +534,8 @@
   "tested_at": "2026-10-24T15:32:14Z",
   "method": "Graph neural network",
   "pattern": "100101100011000110000100101000000110101010011100111010010110000100110011010100010000101010010000001111001",
-  "curve": "results/19/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-05"
  },
  {
   "issue": 19,
@@ -548,7 +549,8 @@
   "tested_at": "2026-10-24T15:36:24Z",
   "method": "Graph neural network",
   "pattern": "100101100011000110010100101000000110101010011000111010000110000100100001010100010001101010010000001011001",
-  "curve": "results/19/7/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-05"
  },
  {
   "issue": 19,
