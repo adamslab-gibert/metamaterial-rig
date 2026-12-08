@@ -1,0 +1,134 @@
+{
+ "accepting": false,
+ "note": "No longer accepting submissions",
+ "updated": "2026-12-04T17:34:12.884Z",
+ "home": false,
+ "auto_fill": false,
+ "command": {
+  "id": "halt-1796319191842",
+  "action": "halt",
+  "at": "2026-12-03T17:33:11.842Z"
+ },
+ "maintenance": true,
+ "commands": [
+  {
+   "id": "homeaxis-1793637484712",
+   "action": "home_axis",
+   "at": "2026-11-02T16:38:04.712Z",
+   "ender": 0,
+   "axis": "Z"
+  },
+  {
+   "id": "fill-1793637593918",
+   "action": "fill",
+   "at": "2026-11-02T16:39:53.918Z"
+  },
+  {
+   "id": "fill-1793723386963",
+   "action": "fill",
+   "at": "2026-11-03T16:29:46.963Z"
+  },
+  {
+   "id": "fill-1793724803528",
+   "action": "fill",
+   "at": "2026-11-03T16:53:23.528Z"
+  },
+  {
+   "id": "fill-1793725382070",
+   "action": "fill",
+   "at": "2026-11-03T17:03:02.070Z"
+  },
+  {
+   "id": "fill-1795542609632",
+   "action": "fill",
+   "at": "2026-11-24T17:50:09.632Z"
+  },
+  {
+   "id": "fill-1795545321512",
+   "action": "fill",
+   "at": "2026-11-24T18:35:21.512Z"
+  },
+  {
+   "id": "halt-1795575182832",
+   "action": "halt",
+   "at": "2026-11-25T02:53:02.832Z"
+  },
+  {
+   "id": "connect-1796155970654",
+   "action": "connect",
+   "at": "2026-12-01T20:12:50.654Z",
+   "mark10": "COM6",
+   "home": false
+  },
+  {
+   "id": "connect-1796156363801",
+   "action": "connect",
+   "at": "2026-12-01T20:19:23.801Z",
+   "ender1": "COM5",
+   "home": false
+  },
+  {
+   "id": "connect-1796156390101",
+   "action": "connect",
+   "at": "2026-12-01T20:19:50.101Z",
+   "ender0": "COM4",
+   "home": false
+  },
+  {
+   "id": "halt-1796156468679",
+   "action": "halt",
+   "at": "2026-12-01T20:21:08.679Z"
+  },
+  {
+   "id": "homeaxis-1796156539139",
+   "action": "home_axis",
+   "at": "2026-12-01T20:22:19.139Z",
+   "ender": 0,
+   "axis": "X"
+  },
+  {
+   "id": "homeaxis-1796156798739",
+   "action": "home_axis",
+   "at": "2026-12-01T20:26:38.739Z",
+   "ender": 0,
+   "axis": "Y"
+  },
+  {
+   "id": "connect-1796157079509",
+   "action": "connect",
+   "at": "2026-12-01T20:31:19.509Z",
+   "ender0": "COM4",
+   "home": false
+  },
+  {
+   "id": "homeaxis-1796157162618",
+   "action": "home_axis",
+   "at": "2026-12-01T20:32:42.618Z",
+   "ender": 0,
+   "axis": "X"
+  },
+  {
+   "id": "halt-1796252222154",
+   "action": "halt",
+   "at": "2026-12-02T22:57:02.153Z"
+  },
+  {
+   "id": "halt-1796252256706",
+   "action": "halt",
+   "at": "2026-12-02T22:57:36.706Z"
+  },
+  {
+   "id": "stop_program-1796252335331",
+   "action": "stop_program",
+   "at": "2026-12-02T22:58:55.331Z"
+  },
+  {
+   "id": "halt-1796319191842",
+   "action": "halt",
+   "at": "2026-12-03T17:33:11.842Z"
+  }
+ ],
+ "auto_resume": true,
+ "rest_every": 200,
+ "rest_minutes": 30
+}
