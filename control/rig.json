@@ -1,7 +1,7 @@
 {
- "accepting": false,
- "note": "No longer accepting submissions",
- "updated": "2026-12-10T19:41:00.263Z",
+ "accepting": true,
+ "note": "",
+ "updated": "2026-12-10T19:43:42.011Z",
  "home": false,
  "auto_fill": false,
  "command": {
