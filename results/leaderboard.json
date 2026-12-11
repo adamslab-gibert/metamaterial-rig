@@ -2107,5 +2107,21 @@
   "method": "A CNN w/ BCE and LR, WEIGHT_DECAY = 2e-4, 1e-3",
   "pattern": "011011011010011100000000000010000101111011010111011000011001011111011111001010000000000000010010100111110",
   "curve": "results/82/4/curve.json"
+ },
+ {
+  "issue": 82,
+  "batch_index": 5,
+  "user": "dschegster",
+  "name": "Devon S.",
+  "target": "T6",
+  "score_N": 1.7285,
+  "stroke_error_mm": -1.03,
+  "max_displacement_mm": 24.27,
+  "reached_20N": true,
+  "max_force_N": 20.0,
+  "tested_at": "2026-12-11T20:36:43Z",
+  "method": "A CNN w/ BCE and LR, WEIGHT_DECAY = 2e-4, 1e-3",
+  "pattern": "111111010110000000000000000011011011110001110000100111001111011111011100010100000000000001001011111111111",
+  "curve": "results/82/5/curve.json"
  }
 ]
