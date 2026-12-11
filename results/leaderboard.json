@@ -1532,5 +1532,21 @@
   "method": "Some were randomly typed, most were created with some form of symmetry.",
   "pattern": "001100010100011000101000110001010001100010101100111010111001110101110011101011100111010111001110101110011",
   "curve": "results/53/9/curve.json"
+ },
+ {
+  "issue": 79,
+  "batch_index": 0,
+  "user": "dschegster",
+  "name": "Devon S.",
+  "target": "T1",
+  "score_N": 2.1817,
+  "stroke_error_mm": -1.839,
+  "max_displacement_mm": 15.961,
+  "reached_20N": true,
+  "max_force_N": 20.0,
+  "tested_at": "2026-12-11T15:31:51Z",
+  "method": "A CNN with BCE and LR, WEIGHT_DECAY = 5e-4, 1e-4",
+  "pattern": "111111111111111111111001001001000001110011110111101111001111011110001100000000000000100001111011111111111",
+  "curve": "results/79/0/curve.json"
  }
 ]
