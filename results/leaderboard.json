@@ -607,7 +607,8 @@
   "tested_at": "2026-10-26T21:36:41Z",
   "method": "A trained 1D CNN using a BCE loss function.",
   "pattern": "111111101111101111000101000010010000011001010101001101000101100101100100100110000111000111011111111111111",
-  "curve": "results/21/2/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 21,
@@ -650,7 +651,8 @@
   "tested_at": "2026-10-26T21:53:53Z",
   "method": "A trained 1D CNN using a BCE loss function.",
   "pattern": "101111100111001000000000000011010101101001011101101101010100100101100110110100001010000100000100110110111",
-  "curve": "results/21/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 21,
@@ -747,7 +749,8 @@
   "tested_at": "2026-10-29T18:46:08Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "111111111110111111111101110001110001110011100111100111001111011110001100000000000000110001111011111011110",
-  "curve": "results/25/0/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -763,7 +766,8 @@
   "tested_at": "2026-10-29T18:48:28Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "111111111110111101110001100001110001110011100111100111101111011110011100000000000000100001101011111111111",
-  "curve": "results/25/1/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -779,7 +783,8 @@
   "tested_at": "2026-10-29T18:50:50Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "101110111110110100110001100001110001110011100111100111001111011110001100001100000000100001101011111111111",
-  "curve": "results/25/2/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -795,7 +800,8 @@
   "tested_at": "2026-10-29T18:52:49Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "111110111110111100110001110011110001110011110111100111001111011110001100001100000000110000101001111011111",
-  "curve": "results/25/3/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -811,7 +817,8 @@
   "tested_at": "2026-10-29T18:55:31Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "011110111110110100010000000001100001110011110111100111001111011110011100000100000000000001110011110011110",
-  "curve": "results/25/4/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -827,7 +834,8 @@
   "tested_at": "2026-10-29T18:57:52Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "111110111110110100010001100001110001110011110111100111001111011110001100001100000000100000101011111011111",
-  "curve": "results/25/5/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -843,7 +851,8 @@
   "tested_at": "2026-10-29T19:01:16Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "101100000100000000000000110011110101111011100111101111011111101110001101001100010000000000000000100011111",
-  "curve": "results/25/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -859,7 +868,8 @@
   "tested_at": "2026-10-29T19:03:58Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "101110111100100100110001110001110001110011100111100111001111011110001100001100000000000000100001110011110",
-  "curve": "results/25/7/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -875,7 +885,8 @@
   "tested_at": "2026-10-29T19:07:21Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "101100000100000000000000000011110101111011100111100111011111101110011101001100000000000000000000100011111",
-  "curve": "results/25/8/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 25,
@@ -891,7 +902,8 @@
   "tested_at": "2026-10-29T19:10:26Z",
   "method": "A CNN algorithm. train/val/test sets were on specified index",
   "pattern": "101000000000000000000000100011110101111011100111100011010111001110011101011100011000000000000000000011011",
-  "curve": "results/25/9/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -907,7 +919,8 @@
   "tested_at": "2026-10-29T19:24:26Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111111111111111011110001100001100011110011001111111110111100001000001000011000111111111111111111",
-  "curve": "results/26/0/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -923,7 +936,8 @@
   "tested_at": "2026-10-29T19:26:48Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111101111000110000110001100001100011100111000111111110001100001100011000111101111011111111111111",
-  "curve": "results/26/1/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -939,7 +953,8 @@
   "tested_at": "2026-10-29T19:28:28Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111101111000110000110001110001100011100011000111001110001100001100011000111000111001111111111111",
-  "curve": "results/26/2/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -971,7 +986,8 @@
   "tested_at": "2026-10-29T19:34:56Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111111111000110000110001100001100011000011000110000110001100001100011000011000111010111111111111",
-  "curve": "results/26/4/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -987,7 +1003,8 @@
   "tested_at": "2026-10-29T19:36:56Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111101110000110000110001100111100011000011000111001110001110001100011000011000011010111111111111",
-  "curve": "results/26/5/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -1003,7 +1020,8 @@
   "tested_at": "2026-10-29T19:38:55Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111101011000110000110001100001100011000011000110000110001100001100011000011000110001111111111111",
-  "curve": "results/26/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -1019,7 +1037,8 @@
   "tested_at": "2026-10-29T19:40:34Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111111111000110000110001100001100011000011000110000110001100001100011000011000110000111111111111",
-  "curve": "results/26/7/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -1035,7 +1054,8 @@
   "tested_at": "2026-10-29T19:42:33Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111111111000011000110000110001100001100011000011000110000110001100001100011000010000010000111111111111",
-  "curve": "results/26/8/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 26,
@@ -1051,7 +1071,8 @@
   "tested_at": "2026-10-29T19:49:03Z",
   "method": "A CNN algorithm, updating the BCE logits to unweighted",
   "pattern": "111111110001000010000110101110001100001000001000010011110100100000100101100011000010000010000111001111111",
-  "curve": "results/26/9/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1067,7 +1088,8 @@
   "tested_at": "2026-10-29T20:13:45Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "111111111111111111111101111000010000110011110111101111101111001110000010000000000000110011111011111011011",
-  "curve": "results/27/0/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1083,7 +1105,8 @@
   "tested_at": "2026-10-29T20:16:47Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "111101111110101111000100000000000001010001110101101111101111011111010110001000100101101111111111011111011",
-  "curve": "results/27/1/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1099,7 +1122,8 @@
   "tested_at": "2026-10-29T20:20:11Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "101101101111100111100000000000000001100011100111101111101111111111001100001000000000100001101111111111101",
-  "curve": "results/27/2/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1115,7 +1139,8 @@
   "tested_at": "2026-10-29T20:22:55Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "101100101110101111101001100001100001100011100111101111101111111110001100001100000000100000101011111011111",
-  "curve": "results/27/3/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1131,7 +1156,8 @@
   "tested_at": "2026-10-29T20:26:19Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "011110101110111100000000000000000000100011110111111111101101011111011100001000000000000001110011111011110",
-  "curve": "results/27/4/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1147,7 +1173,8 @@
   "tested_at": "2026-10-29T20:32:47Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "101110001100000000000000100001110001110111110111101111101111011110011100001100000000000000000011111011111",
-  "curve": "results/27/5/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1163,7 +1190,8 @@
   "tested_at": "2026-10-29T20:36:31Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "001100000001000000000000100001100101100111101111111111111111111110101101001101011000110000000000000000101",
-  "curve": "results/27/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1179,7 +1207,8 @@
   "tested_at": "2026-10-29T20:39:34Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "001100001000100000110000100001100101100111101111111111011111011110101100001100000000000000100000100011110",
-  "curve": "results/27/7/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1195,7 +1224,8 @@
   "tested_at": "2026-10-29T20:42:40Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "001000000000000000000000100011110101101011101111110111011111011110101101001100011000000000000000000010100",
-  "curve": "results/27/8/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 27,
@@ -1211,7 +1241,8 @@
   "tested_at": "2026-10-29T20:45:02Z",
   "method": "CNN plus BCE and regularization",
   "pattern": "001000000000000000000000110011110101101011101111110011010110011110101101001100011000000000000000000010100",
-  "curve": "results/27/9/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-11"
  },
  {
   "issue": 44,
