@@ -99,7 +99,8 @@
   "tested_at": "2026-10-23T02:38:14Z",
   "method": "Reservoir to n, k, L, grow synthesis,",
   "pattern": "101011001010101011010011001011010110111100010011010000011001010100101101100101000100110100101110001110101",
-  "curve": "results/14/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-12"
  },
  {
   "issue": 14,
@@ -394,7 +395,8 @@
   "tested_at": "2026-10-23T05:38:35Z",
   "method": "Reservoir to 8 pattern metrics",
   "pattern": "110101101001010100101100001110101101001010100010011001010011011010110001101010100010000010111001111101110",
-  "curve": "results/16/6/curve.json"
+  "curve": null,
+  "curve_removed": "2026-12-12"
  },
  {
   "issue": 16,
